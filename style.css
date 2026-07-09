@@ -1,0 +1,59 @@
+body {
+    background-color: #050508;
+    color: #cc0000;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#game-container {
+    text-align: center;
+    box-shadow: 0 0 25px #440000;
+    padding: 20px;
+    background: #0b0b12;
+    border-radius: 10px;
+    border: 3px solid #660000;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    color: #ff0000;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+#score-board {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #000000;
+    background: #550000;
+    padding: 5px;
+    display: inline-block;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+#robin-status {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #ffaa00;
+    font-weight: bold;
+}
+
+canvas {
+    /* Polluted, smoggy dark city backdrop */
+    background-color: #141914; 
+    border: 4px solid #330000;
+    display: block;
+    box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.9);
+}
+
+#instructions {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #555555;
+}
